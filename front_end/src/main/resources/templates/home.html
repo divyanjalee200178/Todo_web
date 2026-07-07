@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager — Your day, ordered</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/all/home.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Task Manager</a>
+    <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+    <a class="nav-cta" href="register.html">Get started</a>
+</nav>
+
+<div class="hero" id="top">
+    <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Built for people who finish things</span>
+        <h1>Your day,<br><em>ordered.</em></h1>
+        <p class="lead">Task Manager turns a scattered to-do list into a clear plan — capture what matters, organize it in seconds, and watch your list empty out.</p>
+        <div class="hero-actions">
+            <a class="btn-primary" href="register.html">Get started free →</a>
+            <a class="btn-ghost" href="#how">See how it works</a>
+        </div>
+    </div>
+
+    <div class="demo-card" role="img" aria-label="Preview of a task list with three tasks checking themselves off">
+        <div class="demo-card-head">
+            <span class="demo-title">Today · 3 tasks</span>
+            <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+
+        <div class="task-row" data-t="1">
+            <span class="task-id mono-tag">T-01</span>
+            <span class="task-name">Draft client proposal</span>
+            <span class="task-badge">High</span>
+            <span class="task-check"><svg viewBox="0 0 16 16"><polyline points="3,8 6.5,12 13,4"></polyline></svg></span>
+        </div>
+        <div class="task-row" data-t="2">
+            <span class="task-id mono-tag">T-02</span>
+            <span class="task-name">Review pull request</span>
+            <span class="task-badge">Medium</span>
+            <span class="task-check"><svg viewBox="0 0 16 16"><polyline points="3,8 6.5,12 13,4"></polyline></svg></span>
+        </div>
+        <div class="task-row" data-t="3">
+            <span class="task-id mono-tag">T-03</span>
+            <span class="task-name">Book dentist appointment</span>
+            <span class="task-badge">Low</span>
+            <span class="task-check"><svg viewBox="0 0 16 16"><polyline points="3,8 6.5,12 13,4"></polyline></svg></span>
+        </div>
+
+        <div class="demo-progress"><span></span></div>
+    </div>
+</div>
+
+<div class="stats">
+    <div class="stat"><b>2 min</b><span>average setup time</span></div>
+    <div class="stat"><b>128k+</b><span>tasks completed weekly</span></div>
+    <div class="stat"><b>4.8/5</b><span>average user rating</span></div>
+</div>
+
+<div class="section" id="features">
+    <div class="section-head">
+        <div class="section-eyebrow">Features</div>
+        <h2>Everything a task needs, nothing it doesn't</h2>
+        <p>No clutter, no setup ceremony — just a fast, focused way to track what you need to get done.</p>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h13" stroke-linecap="round"></path></svg></div>
+            <h4>Manage tasks</h4>
+            <p>Create, edit and track your daily tasks in a list that stays out of your way.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" stroke-linejoin="round"></path></svg></div>
+            <h4>Fast and simple</h4>
+            <p>A clean interface with smooth interactions and no loading spinners in sight.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5l-8-3z" stroke-linejoin="round"></path></svg></div>
+            <h4>Secure by default</h4>
+            <p>Your account and data are protected with secure authentication end to end.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3" stroke-linecap="round"></path></svg></div>
+            <h4>Timely reminders</h4>
+            <p>Get nudged before a deadline slips, not after it's already gone.</p>
+        </div>
+    </div>
+</div>
+
+<div class="section" id="how">
+    <div class="section-head">
+        <div class="section-eyebrow">Workflow</div>
+        <h2>Three steps, start to done</h2>
+        <p>The same simple loop, every day.</p>
+    </div>
+
+    <div class="steps">
+        <div class="step">
+            <span class="step-num mono-tag">01</span>
+            <h3>Capture</h3>
+            <p>Add a task the moment it comes to mind, before it gets lost in the noise.</p>
+        </div>
+        <div class="step">
+            <span class="step-num mono-tag">02</span>
+            <h3>Organize</h3>
+            <p>Set a priority and due date so your list sorts itself by what matters most.</p>
+        </div>
+        <div class="step">
+            <span class="step-num mono-tag">03</span>
+            <h3>Complete</h3>
+            <p>Check it off and feel your list get lighter, one task at a time.</p>
+        </div>
+    </div>
+</div>
+
+<div class="cta-banner">
+    <div>
+        <h2>Ready to get organized?</h2>
+        <p>It takes about two minutes to set up your first list.</p>
+    </div>
+    <a class="btn-primary" href="register.html">Create your account →</a>
+</div>
+
+<footer>
+    <span class="foot-brand">© 2026 Task Manager</span>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+</footer>
+
+</body>
+</html>

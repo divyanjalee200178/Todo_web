@@ -1,0 +1,285 @@
+body {
+    background-color: #f0f4ff;
+    position: relative;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    padding-bottom: 30px;
+}
+
+/* ගතික ජ්යාමිතික පසුබිම් රටාව */
+body::before {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background:
+            radial-gradient(circle at 70% 20%, rgba(99, 102, 241, 0.1) 10%, transparent 40%),
+            repeating-conic-gradient(from 30deg, #d9d5d2 0% 5%, transparent 5% 10%),
+            linear-gradient(135deg, rgba(99, 102, 241, 0.05) 25%, transparent 25%);
+    animation: cosmic-flow 60s linear infinite;
+    transform: rotate(15deg);
+    z-index: -1;
+}
+
+@keyframes cosmic-flow {
+    0% { transform: rotate(15deg) translate(0,0); }
+    50% { transform: rotate(15deg) translate(-50%,-50%); }
+    100% { transform: rotate(15deg) translate(0,0); }
+}
+
+/* ත්රිමාණ ආචරණ රටාව */
+body::after {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image:
+            radial-gradient(circle, rgba(255,255,255,0.1) 20%, transparent 60%),
+            linear-gradient(to right bottom, transparent 49%, rgba(99, 102, 241, 0.1) 50%, transparent 51%);
+    background-size: 30px 30px;
+    animation: grid-pulse 8s ease-in-out infinite;
+    z-index: -1;
+}
+
+@keyframes grid-pulse {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 0.7; }
+}
+
+/* හීලික්ස් ආකාර රටාව */
+.holographic-effect {
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: repeating-linear-gradient(
+            45deg,
+            rgba(255,255,255,0.05) 0px,
+            rgba(255,255,255,0.05) 5px,
+            rgba(99, 102, 241, 0.05) 5px,
+            rgba(99, 102, 241, 0.05) 10px
+    );
+    animation: hologram 20s linear infinite;
+    z-index: -1;
+}
+
+@keyframes hologram {
+    from { transform: translateX(0) translateY(0); }
+    to { transform: translateX(-50%) translateY(-50%); }
+}
+.navbar {
+    background: linear-gradient(135deg, #7d7c8f, #9892ef); /* smooth gradient */
+    margin-bottom: 30px;
+    padding: 20px 40px;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* soft shadow */
+    border-radius: 0 0 12px 12px; /* rounded bottom corners */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.is-invalid {
+    border-color: #dc3545 !important;
+}
+
+.invalid-feedback {
+    color: #dc3545;
+    font-size: 0.875em;
+    margin-top: 0.25rem;
+}
+
+
+
+
+#userForm {
+    background: rgba(30, 64, 175, 0.15); /* semi-transparent deep blue */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 20px 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    margin: 40px auto;
+    max-width: 800px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#userForm:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Fixed header with triangle pattern */
+.form-header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+    padding: 25px;
+    position: relative;
+    color: white;
+    text-align: center;
+    margin-top: -5px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.form-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: repeating-linear-gradient(45deg, rgba(30, 64, 175, 0.7) 25%, transparent 25%, transparent 50%,
+    rgba(30, 64, 175, 0.7) 50%, rgba(30, 64, 175, 0.7) 75%, transparent 75%, transparent);
+    background-size: 40px 40px;
+    opacity: 0.5;
+}
+
+.form-header h2 {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    font-size: 24px;
+}
+
+.form-content {
+    padding: 15px 20px;
+}
+
+.form-control {
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    background-color: #fefeff; /* blue background */
+    color: #070707; /* white text */
+    border-radius: 5px;
+    border: 2px solid black;
+}
+
+.form-control::placeholder {
+    color: white; /* white placeholder */
+    opacity: 0.8;
+}
+
+.form-label {
+    font-weight: 500;
+    color: #0a0a0a;
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.btn-primary {
+    background-color: #1e3a8a;
+    border: none;
+    border-radius: 0;
+    padding: 6px 15px;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #1e40af;
+}
+
+.table-container {
+    margin-top: 20px;
+    padding: 0;
+}
+
+/* Fixed table header with triangle pattern */
+.table-header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+    padding: 10px 20px;
+    position: relative;
+    color: white;
+    margin-bottom: 0;
+    overflow: hidden;
+}
+
+.table-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: repeating-linear-gradient(45deg, rgba(30, 64, 175, 0.7) 25%, transparent 25%, transparent 50%,
+    rgba(30, 64, 175, 0.7) 50%, rgba(30, 64, 175, 0.7) 75%, transparent 75%, transparent);
+    background-size: 40px 40px;
+    opacity: 0.5;
+}
+
+.table-header h3 {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    font-size: 18px;
+}
+
+/* Table Styling Enhancements */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+}
+
+.table thead {
+    background-color: #1e3a8a;
+    color: white;
+    font-weight: bold;
+}
+
+.table thead th {
+    padding: 12px;
+    border: 1px solid #1e40af;
+    text-align: left;
+    background-image: linear-gradient(to right, #1e3a8a, #1e40af);
+    color: white;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #f0f4ff; /* soft blue row for even rows */
+}
+
+.table tbody tr:nth-child(odd) {
+    background-color: #ffffff; /* white for odd rows */
+}
+
+.table tbody tr:hover {
+    background-color: #dbeafe; /* light blue on hover */
+}
+
+.table tbody td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    color: #1e3a8a;
+    font-size: 14px;
+}
+
+.button-group {
+    margin: 15px 0;
+}
+
+.row {
+    margin-right: -10px;
+    margin-left: -10px;
+}
+
+.col, .col-1, .col-10, .col-11, .col-12, .col-2, .col-3, .col-4, .col-5, .col-6, .col-7, .col-8, .col-9, .col-auto,
+.col-lg, .col-lg-1, .col-lg-10, .col-lg-11, .col-lg-12, .col-lg-2, .col-lg-3, .col-lg-4, .col-lg-5, .col-lg-6,
+.col-lg-7, .col-lg-8, .col-lg-9, .col-lg-auto, .col-md, .col-md-1, .col-md-10, .col-md-11, .col-md-12, .col-md-2,
+.col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-md-auto, .col-sm, .col-sm-1,
+.col-sm-10, .col-sm-11, .col-sm-12, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8,
+.col-sm-9, .col-sm-auto, .col-xl, .col-xl-1, .col-xl-10, .col-xl-11, .col-xl-12, .col-xl-2, .col-xl-3, .col-xl-4,
+.col-xl-5, .col-xl-6, .col-xl-7, .col-xl-8, .col-xl-9, .col-xl-auto {
+    padding-right: 10px;
+    padding-left: 10px;
+}

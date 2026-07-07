@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo Management</title>
+
+    <link rel="stylesheet" href="css/all/todo.css">
+</head>
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        Todo<span>Manager</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="../resources/templates/login.html">Login</a>
+    </nav>
+
+</header>
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>Todo Management</h2>
+
+        <form id="todoForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Todo ID</label>
+                    <input type="number" id="id" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label>Title</label>
+                    <input type="text" id="title">
+                </div>
+
+                <div class="form-group full">
+                    <label>Description</label>
+                    <textarea id="description" rows="5"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Status</label>
+
+                    <select id="completed">
+                        <option value="false">Pending</option>
+                        <option value="true">Completed</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="button-group">
+
+                <button type="button" class="save" onclick="saveTodo()">
+                    Save
+                </button>
+
+                <button type="button" class="update" onclick="updateTodo()">
+                    Update
+                </button>
+
+                <button type="button" class="delete" onclick="deleteTodo()">
+                    Delete
+                </button>
+
+                <button type="button" class="view" onclick="loadAllTodos()">
+                    View
+                </button>
+
+                <button type="reset" class="clear">
+                    Clear
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <div class="table-card">
+
+        <table>
+
+            <thead>
+
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Description</th>
+                <th>Status</th>
+            </tr>
+
+            </thead>
+
+            <tbody id="dataTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="js/todoManage.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+npm create vite@latest my-react-app
+Project name: my-react-app
+Framework: React
+Variant: JavaScript / TypeScript
+cd my-react-app
+npm install
+npm run dev
+
+
+2. එකම command එකෙන් React + TypeScript Project එකක්
+npm create vite@latest my-react-app -- --template react-ts
+
+ඉන්පසු:
+
+cd my-react-app
+npm install
+npm run dev
+3. React + JavaScript Project එකක්
+npm create vite@latest my-react-app -- --template react
+
+ඉන්පසු:
+
+cd my-react-app
+npm install
+npm run dev
